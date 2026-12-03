@@ -37,3 +37,9 @@ npm run check     # astro check
 - 不要把文案硬编码进组件（一律走 i18n 字典）。
 - 不要提交 `node_modules/`、`dist/`、`.env` 或任何密钥。
 - 不要把 `@bay/landing-ui` 的组件样式用 scoped CSS 覆盖；需要定制时用 `:global` 选择器。
+
+## 全局文档与 Git 规范
+
+- Git 分支、提交、PR：遵循 [`bayjf/docs/GIT-CONVENTION.md`](../bayjf/docs/GIT-CONVENTION.md)。
+- 文档目录、命名、handoff 与归档：遵循 [`bayjf/docs/DOC-CONVENTION.md`](../bayjf/docs/DOC-CONVENTION.md)。
+- 本仓文档入口：[`docs/README.md`](docs/README.md)。
