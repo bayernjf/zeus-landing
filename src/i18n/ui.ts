@@ -75,7 +75,7 @@ export const ui = {
     "stack.layer2.tag": "CONNECT",
     "stack.layer2.title": "MCP connectors · External agents · Execution-agent products",
     "stack.layer2.desc":
-      "pr-helper, loom, atlas — each keeps its own repo and deploy, reports back with task artifacts.",
+      "Repogy, loom, atlas — each keeps its own repo and deploy, reports back with task artifacts.",
     "stack.layer1.tag": "DATA",
     "stack.layer1.title": "Realm directory · Vault · Map manifest · Backups",
     "stack.layer1.desc":
@@ -210,7 +210,7 @@ export const ui = {
     "stack.layer2.tag": "连接层",
     "stack.layer2.title": "MCP 连接器 · 外部 Agent · 执行 Agent 产品",
     "stack.layer2.desc":
-      "pr-helper、loom、atlas——各自独立仓库与部署，以任务产物回传的形式回传到 Zeus。",
+      "Repogy、loom、atlas——各自独立仓库与部署，以任务产物回传的形式回传到 Zeus。",
     "stack.layer1.tag": "数据层",
     "stack.layer1.title": "Realm 目录 · Vault 备份载体 · Map 清单 · 备份",
     "stack.layer1.desc":

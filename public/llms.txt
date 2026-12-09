@@ -81,10 +81,11 @@
 
 ## 产品矩阵：集成，而非吞并
 
-现有矩阵——agent-world、job-agent、agent-dev、pr-helper、atlas、loom，以及展示站 bayjf——各自保持
+现有矩阵——zeus、commerce、job-agent、atlas、loom、repogy，以及展示站 bayjf——各自保持
 独立仓库、独立部署与独立人格，通过统一的**注册握手协议**向 Zeus 负责：注册（暴露 Agent Card）→ 受理
 （Zeus 派发任务，产品变为 headless 能力）→ 回传（任务产物回到 Zeus 统一呈现）。用户只面对 Zeus。
-bayjf 从产品陈列馆升级为 Zeus 的「公开名册」。落地顺序：pr-helper 作为第一个执行 Agent 先行。
+bayjf 从产品陈列馆升级为 Zeus 的「公开名册」。执行 Agent 以完成 Agent Card 注册与健康探针者为准；
+已退休的 agent-world、agent-dev、pr-helper 不再列入。
 
 ## 当前落地状态（v0.1）
 
