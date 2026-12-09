@@ -93,12 +93,13 @@ Data        Realm directory · Vault · Map manifest · Backups        Sovereign
 
 ## Product matrix: integration, not absorption
 
-The existing matrix — agent-world, job-agent, agent-dev, pr-helper, atlas, loom, plus the showcase site
+The existing matrix — zeus, commerce, job-agent, atlas, loom, repogy, plus the showcase site
 bayjf — keeps its own repositories, deployments and personalities, and answers to Zeus through one
 **Registration Handshake Protocol**: register (publish an agent card), accept (Zeus dispatches work; the product becomes
 a headless capability), report back (task artifacts return to Zeus for presentation). The user only ever
-faces Zeus. bayjf turns from a product gallery into Zeus's public roster. Rollout order:
-pr-helper goes first.
+faces Zeus. bayjf turns from a product gallery into Zeus's public roster. Execution agents are those
+that pass Agent Card registration and health checks; retired agent-world, agent-dev and pr-helper are
+no longer listed.
 
 ## Current state (v0.1)
 
