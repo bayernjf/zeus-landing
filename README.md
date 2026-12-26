@@ -73,4 +73,4 @@ Pages 项目 `zeus-landing` 已连接 GitHub 仓库 `bayernjf/zeus-landing`：�
 
 ## 项目约定
 
-见 [AGENTS.md](./AGENTS.md)。Commit 规范见 [git-commit-message.md](./git-commit-message.md)。
+见 [AGENTS.md](./AGENTS.md)。Git 与 commit 规范见 [GIT-CONVENTION](../bayjf/docs/GIT-CONVENTION.md)（远程兜底 [GitHub](https://github.com/bayernjf/bayjf/blob/dev/docs/GIT-CONVENTION.md)）。
